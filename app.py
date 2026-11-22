@@ -1,8 +1,8 @@
 import os
 
 # HTTP/SOCKS ports for local proxy software
-os.environ['HTTP_PROXY'] = 'http://127.0.0.1:10808'
-os.environ['HTTPS_PROXY'] = 'http://127.0.0.1:10808'
+# os.environ['HTTP_PROXY'] = 'http://127.0.0.1:10808'
+# os.environ['HTTPS_PROXY'] = 'http://127.0.0.1:10808'
 
 
 import streamlit as st
