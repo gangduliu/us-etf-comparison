@@ -10,7 +10,7 @@ from ui import inject_custom_css
 
 # 1. Page basic configuration
 st.set_page_config(
-    page_title="US Stock & ETF Dashboard",
+    page_title="US Stock & ETF Comparison Dashboard",
     page_icon="📈",
     layout="wide",
     initial_sidebar_state="expanded"
