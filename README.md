@@ -1,6 +1,7 @@
 # 📊 US Stock & ETF Comparison
 
-🔗 **Live Demo**: [https://us-etf-comparison-fwxajappnqdk2ek94i3kk7q.streamlit.app//](https://us-etf-comparison-fwxajappnqdk2ek94i3kk7q.streamlit.app/)
+* **Live Demo**: [US Stock Comparison Dashboard](https://us-etf-comparison-fwxajappnqdk2ek94i3kk7q.streamlit.app/)
+* **Introducation**: [US Stock Comparison Dashboard](https://buymeacoffee.com/qingning618/us-stock-etf-comparison-analysis)
 
 ---
 
@@ -35,4 +36,4 @@ This is a professional-grade **US Stock & ETF Analysis and Portfolio Management 
 
 If you find my projects or tools helpful, feel free to buy me a coffee! Your support helps keep my open-source tools running and motivates me to build more.
 
-[![Buy me a lime](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20lime&emoji=🍋‍🟩&slug=qingning618&button_colour=40DCA5&font_colour=ffffff&font_family=Cookie&outline_colour=000000&coffee_colour=FFDD00)](https://buymeacoffee.com/qingning618/us-stock-etf-comparison-analysis)
+[![Buy me a lime](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20lime&emoji=🍋‍🟩&slug=qingning618&button_colour=40DCA5&font_colour=ffffff&font_family=Cookie&outline_colour=000000&coffee_colour=FFDD00)](https://buymeacoffee.com/qingning618)
